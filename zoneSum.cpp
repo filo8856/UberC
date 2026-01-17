@@ -61,7 +61,7 @@ int32_t main()
     int T, i, j, n, k, m;
     T=1;
     string s;
-    cin >> T;
+    //cin >> T;
     while (T--)
     {
         cin >> n;
